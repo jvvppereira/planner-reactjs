@@ -2,7 +2,7 @@ import { CheckCircle, CheckCircle2, CircleDashed, UserCog } from "lucide-react";
 import React, { useEffect, useState } from "react";
 import { Button } from "../../components/button";
 import { useParams } from "react-router-dom";
-import { api } from "../../lib/axios";
+import { api } from "../../lib/api";
 
 interface Participants {
     id: string

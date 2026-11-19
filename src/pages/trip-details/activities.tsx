@@ -1,7 +1,7 @@
 import { CircleCheck } from "lucide-react";
 import React, { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
-import { api } from "../../lib/axios";
+import { api } from "../../lib/api";
 
 interface Activity {
     date: string

@@ -2,7 +2,7 @@ import { MapPin, Calendar, Settings2 } from "lucide-react";
 import React, { useEffect, useState } from "react";
 import { Button } from "../../components/button";
 import { useParams } from "react-router-dom";
-import { api } from '../../lib/axios'
+import { api } from '../../lib/api'
 import { formatDate } from "../../lib/formatDate";
 
 interface Trip {
