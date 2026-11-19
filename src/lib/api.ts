@@ -1,6 +1,6 @@
 const BASE_URL = 'http://localhost:3000'
 
-async function request<T>(endpoint: string, options: RequestInit = {}): Promise<{ data: T }> {
+async function request<T = any>(endpoint: string, options: RequestInit = {}): Promise<{ data: T }> {
   const headers = new Headers({
     'Content-Type': 'application/json',
     ...options.headers,
@@ -20,8 +20,8 @@ async function request<T>(endpoint: string, options: RequestInit = {}): Promise<
 }
 
 export const api = {
-  get: <T>(url: string) => request<T>(url),
-  post: <T>(url: string, body: unknown) => request<T>(url, {
+  get: <T = any>(url: string) => request<T>(url),
+  post: <T = any>(url: string, body: unknown) => request<T>(url, {
     method: 'POST',
     body: JSON.stringify(body),
   }),
